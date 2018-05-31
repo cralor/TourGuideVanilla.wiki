@@ -1,0 +1,6 @@
+TODO...
+
+* A look at each quest guide icon and what it means
+* Interacting with the UI itself (notes, checkbox, etc.)
+* Interacting with the status frame (going back a few steps, or looking ahead, etc)
+* more...
